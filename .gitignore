@@ -1,0 +1,142 @@
+# =========================================
+# Node / Frontend (Signal · React · Solid · Vite)
+# =========================================
+node_modules/
+.pnp
+.pnp.js
+.yarn/install-state.gz
+
+# Build outputs
+dist/
+dist-ssr/
+build/
+.next/
+.nuxt/
+.output/
+.vite/
+.turbo/
+.parcel-cache/
+
+# Test / coverage
+coverage/
+*.lcov
+.nyc_output/
+
+# Package manager
+.npm
+.pnpm-store/
+.yarn-cache/
+yarn-error.log
+npm-debug.log*
+pnpm-debug.log*
+
+# =========================================
+# Android / Kotlin (Compose Snapshot Lab)
+# =========================================
+.gradle/
+local.properties
+captures/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Kotlin compiler
+.kotlin/
+kotlin-js-store/
+
+# =========================================
+# iOS / Swift (SwiftUI AttributeGraph Lab)
+# =========================================
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+DerivedData/
+*.xcuserstate
+*.xcuserdatad/
+Pods/
+Carthage/Build/
+.swiftpm/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# =========================================
+# JVM / Java (shared with Android lab)
+# =========================================
+*.class
+*.jar
+*.war
+*.nar
+*.ear
+hs_err_pid*
+replay_pid*
+out/
+target/
+
+# =========================================
+# Database (InnoDB MVCC Lab)
+# =========================================
+*.sqlite
+*.sqlite3
+*.db
+mysql-data/
+postgres-data/
+docker-volumes/
+*.dump
+*.sql.bak
+dumps/
+
+# =========================================
+# IDE / Editor
+# =========================================
+.idea/
+*.iml
+*.iws
+*.ipr
+.idea_modules/
+.vscode/
+.fleet/
+.classpath
+.project
+.settings/
+.metals/
+.bloop/
+bin/
+
+# =========================================
+# Environment
+# =========================================
+.env
+.env.local
+.env.*.local
+.envrc
+
+# =========================================
+# Logs
+# =========================================
+*.log
+logs/
+lerna-debug.log*
+
+# =========================================
+# OS
+# =========================================
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# =========================================
+# Temp
+# =========================================
+*.tmp
+*.swp
+*.swo
+*.bak
+*~
+.cache/
